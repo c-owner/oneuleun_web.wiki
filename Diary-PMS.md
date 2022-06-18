@@ -3,4 +3,4 @@
 ---
 
 
-[ERD Cloud](https://github.com/Eight-Corner/diary_web_api)
+[ERD Cloud](https://www.erdcloud.com/team/9HhW83a5ox5FsyjCb)
