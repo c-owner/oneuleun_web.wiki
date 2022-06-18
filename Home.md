@@ -1,1 +1,1 @@
-Welcome to the diary_web wiki!
+오늘은 위키
