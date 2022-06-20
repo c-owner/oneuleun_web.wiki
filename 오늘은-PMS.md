@@ -3,3 +3,5 @@
 ---
 ### Database Model
 [ERD Cloud](https://www.erdcloud.com/team/9HhW83a5ox5FsyjCb)
+
+[ERD PNG](https://github.com/Eight-Corner/oneuleun_web_api/wiki/ERD)
