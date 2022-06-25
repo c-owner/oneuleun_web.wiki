@@ -7,4 +7,6 @@
 
 [오늘은_web_api_repo](https://github.com/eight-corner/oneuleun_web_api/)
 
+[커뮤니티/토론장](https://github.com/Eight-Corner/oneuleun_web/discussions)
+
 최근 편집자 : Corner
