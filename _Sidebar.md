@@ -11,4 +11,6 @@
 
 [커뮤니티/토론장](https://github.com/Eight-Corner/oneuleun_web/discussions)
 
+[팀 노션](https://www.notion.so/corner-pms/b46c6c46c5c74b128c58a218b5480b5a)
+
 최근 편집자 : Corner
